@@ -1,17 +1,11 @@
 ### Sample State
 
 `{  
-
     entities: {  
-
       users: {   
-
         1: {  
-
           id: 1,   
-
           username: "Wild_one"  
-
         },   
         15: { 
           id: 15,    
