@@ -16,8 +16,16 @@
 * Profile Index
     * Personal Info
     * Overview
+    * Reviews
 
 ## Location Search
 
 * Locations Index
     * Location Show Page
+
+## Bookings
+
+* Bookings Index
+    * Create Booking
+    * Past Bookings
+    * Booking Show Page
