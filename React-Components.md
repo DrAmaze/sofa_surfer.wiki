@@ -29,3 +29,4 @@
     * Create Booking
     * Past Bookings
     * Booking Show Page
+    * Update Booking
