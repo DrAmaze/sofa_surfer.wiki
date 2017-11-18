@@ -17,6 +17,7 @@
 
 * Locations Index
     * Location Show Page
+        * local hosts
 
 ## Bookings
 
