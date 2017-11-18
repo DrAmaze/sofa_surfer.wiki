@@ -1,16 +1,18 @@
 # Wireframes  
 
 ## Splash Page
-![Splash page wireframe](https://github.com/DrAmaze/sofa_surfer/blob/master/splash_page.png)
+![Splash page wireframe](https://github.com/DrAmaze/sofa_surfer/blob/master/wireframes/splash_page.png)
 
 ## Session Form
+![New User form](https://github.com/DrAmaze/sofa_surfer/blob/master/wireframes/Session.png)
 
-
-## Dashboard/Location Index
+## Dashboard/Location
 
 ## Location Show
+![Location show page](https://github.com/DrAmaze/sofa_surfer/blob/master/wireframes/LocationShow.png)
 
-## Bookings Index
+## User Profile
+![User show page](https://github.com/DrAmaze/sofa_surfer/blob/master/wireframes/Profile.png)
 
-## Booking show
+
 
