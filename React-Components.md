@@ -13,7 +13,7 @@
 
 ## Dashboard
 
-# Location
+### Location
 
 * Locations Index
     * Location Show Page
