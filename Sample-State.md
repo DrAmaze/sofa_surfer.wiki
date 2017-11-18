@@ -48,6 +48,21 @@
         }  
       },
       favorites: {
+        1: {
+          id: 1,     
+          username: "Wild_one",    
+          city: "Bali",
+          country: "Indonesia"    
+        }
+      }
+      references: {
+        1: {
+          user: "Wild_one",     
+          author: "pizzaLunatic",     
+          recommendation: true,    
+          rating: 4,     
+          body: "She showed me a wonderful time exploring the city she loves.  What a great cook!",    
+        }
       }
     },
     ui: { 
