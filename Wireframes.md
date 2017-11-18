@@ -7,6 +7,7 @@
 ![New User form](https://github.com/DrAmaze/sofa_surfer/blob/master/wireframes/Session.png)
 
 ## Dashboard/Location
+![Dashboard page](https://github.com/DrAmaze/sofa_surfer/blob/master/wireframes/Dashboard.png)
 
 ## Location Show
 ![Location show page](https://github.com/DrAmaze/sofa_surfer/blob/master/wireframes/LocationShow.png)
