@@ -6,5 +6,5 @@ Welcome to the sofa_surfer wiki!
 [Schema](https://github.com/DrAmaze/sofa_surfer/wiki/Database-Schema)  
 [Routes](https://github.com/DrAmaze/sofa_surfer/wiki/Routes)   
 [Sample State](https://github.com/DrAmaze/sofa_surfer/wiki/Sample-State)    
-[Component Heirarchy](https://github.com/DrAmaze/sofa_surfer/wiki/React-Components)    
+[Component Hierarchy](https://github.com/DrAmaze/sofa_surfer/wiki/React-Components)    
 [Wireframes](https://github.com/DrAmaze/sofa_surfer/wiki/Wireframes)    
