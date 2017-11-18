@@ -2,7 +2,7 @@ Welcome to the sofa_surfer wiki!
 
 [Sofa Surfer Heroku] (unavailable as of yet)
 
-[MVP List](https://github.com/DrAmaze/sofa_surfer/wiki/MVP-List) 
+[MVP List](https://github.com/DrAmaze/sofa_surfer/wiki/MVP-List)    
 [Schema](https://github.com/DrAmaze/sofa_surfer/wiki/Database-Schema)  
 [Routes](https://github.com/DrAmaze/sofa_surfer/wiki/Routes)   
 [Sample State](https://github.com/DrAmaze/sofa_surfer/wiki/Sample-State)    
