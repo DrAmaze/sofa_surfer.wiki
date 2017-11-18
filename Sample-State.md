@@ -24,6 +24,10 @@
         } 
       },  
       bookings: { 
+        1: {
+          city: "Baltimore",
+          country: "United States",
+          arrival: "12/19/2017",
       },  
     },
     ui: { 
