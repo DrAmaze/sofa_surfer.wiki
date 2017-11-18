@@ -7,16 +7,24 @@
         1: {  
           id: 1,   
           username: "Wild_one",  
+          age: 28,    
+          email: "ww@appacademy.io",   
+          phone: 1234567890,     
           hosting: false,      
           city: "San Francisco",     
           country: "United States"        
+          aboutMe: "yadyyada"    
         },   
         15: { 
           id: 15,        
-          username: "WhitePanda",    
+          username: "WhitePanda",     
+          age: 48,    
+          email: "gigglemonster@aim.com",   
+          phone: 2436569843,    
           hosting: true,       
           city: "Baltimore",        
-          country: "United States"      
+          country: "United States",      
+          aboutMe: "I do a lot of fun things."    
         } 
       },  
       locations: { 
@@ -39,6 +47,8 @@
           departure: "12/29/2017",   
         }  
       },
+      favorites: {
+      }
     },
     ui: { 
       loading: true/false
