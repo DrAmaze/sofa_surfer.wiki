@@ -1,4 +1,6 @@
 # Wireframes  
 
-## Session Form
+## Splash Page
 ![Splash page wireframe](https://github.com/DrAmaze/sofa_surfer/blob/master/splash_page.png)
+
+## Session Form
