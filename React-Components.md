@@ -11,14 +11,9 @@
 * SessionFormController
     * Session Form
 
-## Dashboard/Profile
+## Dashboard
 
-* Profile Index
-    * Personal Info
-    * Overview
-    * Reviews
-
-## Location Search
+# Location
 
 * Locations Index
     * Location Show Page
@@ -30,3 +25,11 @@
     * Past Bookings
     * Booking Show Page
     * Update Booking
+
+## Profile
+
+* Profile Index
+    * Personal Info
+    * Overview
+    * Reviews
+
