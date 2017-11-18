@@ -61,7 +61,8 @@
           author: "pizzaLunatic",     
           recommendation: true,    
           rating: 4,     
-          body: "She showed me a wonderful time exploring the city she loves.  What a great cook!",    
+          body: "She showed me a wonderful time exploring the city she loves.     
+                 What a great cook!",    
         }
       }
     },
