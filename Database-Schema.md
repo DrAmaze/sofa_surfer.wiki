@@ -40,6 +40,7 @@
 |`created_at`     |   datetime    | not null               |
 |`updated_at`     |   datetime    | not null               |
 * `traveler_id` references `users`
+* `host_id` references `users' through 'location`
 * `location_id` references `location`
 
 ## favorites
