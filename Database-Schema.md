@@ -9,8 +9,8 @@
 |`phone`          |    string     |                              |
 |`age`            |    integer    |                              |
 |`hosting`        |    boolean    | not null                     |
-|`city`           |    string     |                              |
-|`country`        |    string     |                              |
+|`city`           |    string     | indexed                      |
+|`country`        |    string     | indexed                      |
 |`aboutMe`        |    text       |                              |
 |`img_url`        |    string     |                              |
 |`password_digest`|    string     | not null                     |
@@ -22,8 +22,8 @@
 |**column name**  | **data type** | **details**            |
 |-----------------|---------------|------------------------|  
 |`id`             |   integer     | not null, primary key  | 
-|`city`           |   string      | not null               |
-|`country`        |   string      | not null               |
+|`city`           |   string      | not null, indexed      |
+|`country`        |   string      | not null, indexed      |
 |`img_url`        |   string      | not null               |
 |`created_at`     |   datetime    | not null               |
 |`updated_at`     |   datetime    | not null               |
@@ -40,6 +40,9 @@
 |**column name**  | **data type** | **details**            |
 |-----------------|---------------|------------------------|  
 |`id`             |   integer     | not null, primary key  | 
+|`user_id`        |   integer     | not null, indexed, foreign key|
+|`city`           |   string      | not null, indexed      |
+|`country`        |   string      | not null, indexed      | 
 |`created_at`     |   datetime    | not null               |
 |`updated_at`     |   datetime    | not null               |
 
@@ -49,8 +52,9 @@
 |`id`             |   integer     | not null, primary key  | 
 |`user`           |   string      | not null               |
 |`author_id`      |   integer     | not null, foreign key  |
-|`user`           |   string      | not null               |
-|`user`           |   string      | not null               |
+|`recommendation` |   boolean     | not null               |
+|`rating`         |   integer     | not null               |
+|`body`           |   text        |                        |
 |`created_at`     |   datetime    | not null               |
 |`updated_at`     |   datetime    | not null               |
 * author_id references users
