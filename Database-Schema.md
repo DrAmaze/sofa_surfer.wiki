@@ -54,7 +54,7 @@
 * `user_id` references `user`
 * `location_id` references `location`
 
-## references
+## reviews
 |**column name**  | **data type** | **details**            |
 |-----------------|---------------|------------------------|  
 |`id`             |   integer     | not null, primary key  | 
