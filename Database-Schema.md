@@ -6,7 +6,7 @@
 |`id`             |    integer    | not null, primary key        | 
 |`username`       |    string     | not null, indexed, unique    |     
 |`email`          |    string     | not null, indexed, unique    |
-|`phone`          |    string     |                              |
+|`phone`          |    string     | unique                       |
 |`age`            |    integer    |                              |
 |`hosting`        |    boolean    | not null                     |
 |`location_id`    |    integer    | not_null, foreign_key, indexed|
