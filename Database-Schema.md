@@ -33,7 +33,7 @@
 |-----------------|---------------|------------------------|  
 |`id`             |   integer     | not null, primary key  | 
 |`traveler_id`    |   integer     | not null, foreign key  |
-|`host_id`        |   integer     | not null, indexed      |
+|`host_id`        |   integer     | not null, foreign key, indexed|
 |`location_id`    |    integer    | not_null, foreign_key, indexed|
 |`arrival`        |   datetime    | not null,              |
 |`departure`      |   datetime    | not null,              |
