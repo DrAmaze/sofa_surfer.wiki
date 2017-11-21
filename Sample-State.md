@@ -1,7 +1,6 @@
 ### Sample State
 
 `{   
-
     entities: {  
       users: {   
         1: {  
@@ -9,10 +8,9 @@
           username: "Wild_one",  
           age: 28,    
           email: "ww@appacademy.io",   
-          phone: 1234567890,     
+          phone: "1234567890",     
           hosting: false,      
-          city: "San Francisco",     
-          country: "United States"        
+          location_id: 2,        
           aboutMe: "yadyyada"    
         },   
         15: { 
@@ -20,10 +18,9 @@
           username: "WhitePanda",     
           age: 48,    
           email: "gigglemonster@aim.com",   
-          phone: 2436569843,    
+          phone: "2436569843",    
           hosting: true,       
-          city: "Baltimore",        
-          country: "United States",      
+          location_id: 7,      
           aboutMe: "I do a lot of fun things."    
         } 
       },  
@@ -31,18 +28,20 @@
         2: { 
           city: "San Francisco",  
           country: "United States",  
+          img_url: "http://www.gertchristen.org/wordpress/wp-content/uploads/2016/03/san-francisco-san-francisco-
+                    bay-1112x630.jpg",       
         },  
         7: { 
           city: "Baltimore",  
           country: "United States",  
+          img_url: "http://www.trbimg.com/img-58d349a8/turbine/bs-bz-baltimore-population-loss-jumps-20170322",    
         } 
       },  
       bookings: { 
         1: {    
           traveler: "Wild_one",     
           host: "WhitePanda",      
-          city: "Baltimore",     
-          country: "United States",     
+          location_id: 7,   
           arrival: "12/19/2017",    
           departure: "12/29/2017",   
         }  
@@ -51,8 +50,7 @@
         1: {
           id: 1,     
           username: "Wild_one",    
-          city: "Bali",
-          country: "Indonesia"    
+          location_id: 13    
         }
       }
       references: {
