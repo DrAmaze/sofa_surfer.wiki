@@ -22,8 +22,8 @@
 |**column name**  | **data type** | **details**            |
 |-----------------|---------------|------------------------|  
 |`id`             |   integer     | not null, primary key  | 
-|`city`           |   string      | not null, indexed      |
-|`country`        |   string      | not null, indexed      |
+|`street`         |   string      | not null, indexed      |
+|`neighborhood`   |   string      | not null, indexed      |
 |`img_url`        |   string      | not null               |
 |`created_at`     |   datetime    | not null               |
 |`updated_at`     |   datetime    | not null               |
