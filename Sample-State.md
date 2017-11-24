@@ -27,14 +27,14 @@
       },  
       locations: { 
         2: { 
-          city: "San Francisco",  
-          country: "United States",  
+          street: "Godeus st",  
+          neighborhood: "Bernal Heights",  
           img_url: "http://www.gertchristen.org/wordpress/wp-content/uploads/2016/03/san-francisco-san-francisco-
                     bay-1112x630.jpg",       
         },  
         7: { 
-          city: "Baltimore",  
-          country: "United States",  
+          street: "Geary Ave",  
+          neighborhood: "Inner Richmond",  
           img_url: "http://www.trbimg.com/img-58d349a8/turbine/bs-bz-baltimore-population-loss-jumps-20170322",    
         } 
       },  
