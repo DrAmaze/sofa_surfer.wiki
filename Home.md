@@ -1,6 +1,6 @@
 Welcome to the sofa_surfer wiki!
 
-[Sofa Surfer Heroku] (unavailable as of yet)
+[Sofa Surfer Heroku] (https://dashboard.heroku.com/apps/sofasurfer)
 
 [MVP List](https://github.com/DrAmaze/sofa_surfer/wiki/MVP-List)    
 [Schema](https://github.com/DrAmaze/sofa_surfer/wiki/Database-Schema)  
